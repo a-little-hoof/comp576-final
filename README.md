@@ -13,30 +13,29 @@ This project studies likelihood versus prompt alignment, FID reference sensitivi
 | Exact best-of-k and uncertainty | [Subset aggregation and paired prompt bootstrap](analysis/sampling/aggregate_sampling.py) |
 | Likelihood versus CLIP | [Numerical results](analysis/reported/likelihood_clip.csv); the original experiment implementation has not been located |
 
-The sampling implementation was recovered from the research project's source on the cluster. The FID tools use the surviving ADM evaluator with portable reference-comparison and resampling drivers. Each experiment directory documents its source, dependencies, and commands. GPU generation and scoring are separate from the lightweight report build below.
+The sampling implementation was recovered from the research project's source on the cluster. The FID tools use the surviving ADM evaluator with portable reference-comparison and resampling drivers. Each experiment directory documents its source, dependencies, and commands. GPU generation and scoring are separate from the figure-generation workflow below.
 
 ## Report and results
 
-- [Final report](main.pdf), [LaTeX source](main.tex), and [references](references.bib).
+- [Final report (PDF)](main.pdf).
 - `analysis/sampling/`: derived curves, per-prompt summaries, and the analysis protocol in `AUDIT.md`.
 - `analysis/reported/`: likelihood, reference-sensitivity, and real–real resampling tables with source metadata.
 - `scripts/make_figures.py`: regenerates all four report figures from the included tables.
 
 The editable report is maintained in [Overleaf](https://www.overleaf.com/project/6af3839f8d6f88e4c6e4bd3b).
 
-## Build the figures and PDF
+## Regenerate the figures
 
-Use Python 3.10 or newer and Tectonic (tested with version 0.15.0):
+Use Python 3.10 or newer:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python scripts/make_figures.py
-tectonic --keep-logs --reruns 2 main.tex
 ```
 
-The figures can be rebuilt entirely from the included CSV files. The IEEEtran class and bibliography style are included unmodified; their original license notices remain in those files.
+The figures can be rebuilt entirely from the included CSV files. Edit and compile the paper in the linked Overleaf project.
 
 ## Recompute sampling scores
 

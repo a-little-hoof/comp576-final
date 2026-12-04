@@ -10,3 +10,10 @@ __pycache__/
 figures/*.png
 runs/
 outputs/
+
+# Paper source is maintained in Overleaf.
+/main.tex
+/references.bib
+/IEEEtran.cls
+/IEEEtran.bst
+/references_audit.json
