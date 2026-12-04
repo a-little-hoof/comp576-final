@@ -1,0 +1,162 @@
+{
+  "provenance": {
+    "source_url": "https://a-little-hoof.github.io/blog/how-to-evaluate-your-generative-model/",
+    "source_title": "Struggling Toward Generative Model Evaluation",
+    "source_kind": "Author-reported results in a user-supplied public blog; not recomputed from raw observations",
+    "retrieved_date": "2026-12-01",
+    "source_repository": "https://github.com/a-little-hoof/a-little-hoof.github.io",
+    "source_path": "_posts/2026-07-08-how-to-evaluate-your-generative-model.md",
+    "source_blob_sha": "2ad9d2fe0409ea2dc28ac918bdf7791b2c72aab7",
+    "source_latest_file_commit": "293a5d3ec58fe9ceded38ac947244cd9d3d6eccd",
+    "source_permalink": "https://github.com/a-little-hoof/a-little-hoof.github.io/blob/293a5d3ec58fe9ceded38ac947244cd9d3d6eccd/_posts/2026-07-08-how-to-evaluate-your-generative-model.md",
+    "source_sha256": "0f99d263a0b36519f9e539fe8fd8c682ee4fd0d68f53e80f3fdb9f8617ad2fa6",
+    "raw_observation_files_located": false,
+    "linked_experiment_code_or_data_found": false,
+    "source_authors": [
+      "Yifei Wang",
+      "Xiaoyu Wu",
+      "Chen Wei"
+    ],
+    "source_year": 2026,
+    "authorship_source_lines": [
+      937,
+      942
+    ]
+  },
+  "likelihood_clip": {
+    "model": "SD3.5-Large",
+    "reported_design": "Multiple generated images per prompt; paired latent likelihood and CLIP scores for the same image; within-prompt Spearman statistic.",
+    "rows": [
+      {
+        "n_prompts": 8,
+        "images_per_prompt": 16,
+        "regime_reported": "without CFG",
+        "within_prompt_spearman_reported": 0.109,
+        "p_value_reported": 0.22,
+        "source_line": 205
+      },
+      {
+        "n_prompts": 8,
+        "images_per_prompt": 16,
+        "regime_reported": "with CFG",
+        "within_prompt_spearman_reported": 0.104,
+        "p_value_reported": 0.24,
+        "source_line": 206
+      },
+      {
+        "n_prompts": 2,
+        "images_per_prompt": 96,
+        "regime_reported": "without CFG",
+        "within_prompt_spearman_reported": 0.078,
+        "p_value_reported": 0.28,
+        "source_line": 207
+      },
+      {
+        "n_prompts": 2,
+        "images_per_prompt": 96,
+        "regime_reported": "with CFG",
+        "within_prompt_spearman_reported": 0.203,
+        "p_value_reported": 0.0047,
+        "source_line": 208
+      }
+    ],
+    "not_specified": [
+      "Exact prompts and seeds",
+      "Exact checkpoint revision",
+      "Generation solver, number of steps, and image resolution",
+      "Numerical CFG scale",
+      "CLIP encoder/checkpoint and preprocessing",
+      "Latent-likelihood estimation algorithm and numerical settings",
+      "Whether likelihood scoring uses the same guided dynamics as generation",
+      "How within-prompt correlations are aggregated across prompts",
+      "Statistical test or pooling rule used for the reported p-values",
+      "Raw image-level score pairs"
+    ],
+    "interpretation": "Descriptive evidence of small reported associations in these settings. Do not treat reported p-values as independently validated significance tests, and do not claim likelihood is generally unrelated to human alignment."
+  },
+  "fid_reference": {
+    "reported_design": "ImageNet-256 comparison: the exact same generated samples for each input-space setting are scored against Val-50k, random Train-50k, and ADM/guided-diffusion VIRTUAL_imagenet256_labeled.npz.",
+    "rows": [
+      {
+        "input_space": "RAE",
+        "val_50k": 4.295,
+        "train_50k": 4.008,
+        "adm_virtual": 3.535,
+        "source_line": 472
+      },
+      {
+        "input_space": "PAE",
+        "val_50k": 2.976,
+        "train_50k": 3.539,
+        "adm_virtual": 2.889,
+        "source_line": 473
+      },
+      {
+        "input_space": "VA-VAE",
+        "val_50k": 4.204,
+        "train_50k": 5.524,
+        "adm_virtual": 4.859,
+        "source_line": 474
+      }
+    ],
+    "not_specified": [
+      "Generated-sample count per setting",
+      "Exact generator and autoencoder checkpoints, training recipe, and CFG",
+      "Generated-sample seeds",
+      "Reference subset seed and class sampling protocol",
+      "VIRTUAL reference cardinality and exact statistics file hash",
+      "Inception implementation and image preprocessing",
+      "Repeated draws or uncertainty for each table entry"
+    ],
+    "interpretation": "Reference choice changes scores in different directions and reverses the RAE/VA-VAE ordering. The VIRTUAL comparison does not isolate sample-size effects: reference membership, construction, and preprocessing may also differ."
+  },
+  "real_real_resampling": {
+    "reported_design": "100 independent random draws of 50,000 ImageNet training images, compared with Val, VIRTUAL, and JiT references.",
+    "rows": [
+      {
+        "reference": "Val",
+        "n_draws": 100,
+        "training_images_per_draw": 50000,
+        "mean": 2.223,
+        "std": 0.029,
+        "variance": 0.00084,
+        "minimum": 2.137,
+        "maximum": 2.276,
+        "source_line": 504
+      },
+      {
+        "reference": "VIRTUAL",
+        "n_draws": 100,
+        "training_images_per_draw": 50000,
+        "mean": 0.857,
+        "std": 0.011,
+        "variance": 0.00013,
+        "minimum": 0.831,
+        "maximum": 0.88,
+        "source_line": 505
+      },
+      {
+        "reference": "JiT",
+        "n_draws": 100,
+        "training_images_per_draw": 50000,
+        "mean": 0.754,
+        "std": 0.011,
+        "variance": 0.00012,
+        "minimum": 0.726,
+        "maximum": 0.777,
+        "source_line": 506
+      }
+    ],
+    "not_specified": [
+      "Per-draw FID observations",
+      "Random seeds",
+      "Sampling with or without replacement within each draw",
+      "Class balancing or stratification",
+      "Overlap with the training-derived reference sets",
+      "Exact JiT reference identity, size, or file hash",
+      "Feature extraction and preprocessing implementation",
+      "Whether standard deviation uses sample or population normalization"
+    ],
+    "interpretation": "These standard deviations describe reported real-real resampling variation under those particular references. They are not error bars or confidence intervals for a generator FID, do not quantify training-seed variation, and are not a universal FID floor."
+  }
+}

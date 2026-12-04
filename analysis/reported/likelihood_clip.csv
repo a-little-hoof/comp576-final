@@ -1,0 +1,5 @@
+n_prompts,images_per_prompt,regime_reported,within_prompt_spearman_reported,p_value_reported,source_line
+8,16,without CFG,0.109,0.22,205
+8,16,with CFG,0.104,0.24,206
+2,96,without CFG,0.078,0.28,207
+2,96,with CFG,0.203,0.0047,208

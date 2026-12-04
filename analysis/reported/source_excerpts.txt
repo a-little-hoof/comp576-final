@@ -1,0 +1,47 @@
+Source: https://github.com/a-little-hoof/a-little-hoof.github.io/blob/293a5d3ec58fe9ceded38ac947244cd9d3d6eccd/_posts/2026-07-08-how-to-evaluate-your-generative-model.md
+
+Likelihood evaluation
+191: #### Likelihood evaluation
+192:
+193: Log-likelihood is a tempting evaluation criterion because a generative model is supposed to assign high probability to realistic data. For conditional generation, the analogous quantity is
+194:
+195: $$
+196: \log p_\theta(x \mid c),
+197: $$
+198:
+199: where $x$ is an image and $c$ is the text prompt. If likelihood were a good prompt-alignment metric, images with higher likelihood under a prompt should also receive higher CLIP scores for that prompt.
+200:
+201: A simple SD3.5-Large experiment tests this directly. For each prompt, multiple images are generated, each image is scored by latent likelihood $\log p_\theta(x \mid c)$, and the same image is scored by CLIP. The relevant statistic is the within-prompt Spearman correlation between likelihood and CLIP score, because raw pooling across prompts is confounded by prompt-specific likelihood offsets.
+202:
+203: | Images | Generation/scoring regime | Within-prompt Spearman: likelihood vs CLIP |
+204: | :---: | :---: | :---: |
+205: | 8 prompts x 16 images | without CFG | +0.109 (p=0.22) |
+206: | 8 prompts x 16 images | with CFG | +0.104 (p=0.24) |
+207: | 2 prompts x 96 images | without CFG | +0.078 (p=0.28) |
+208: | 2 prompts x 96 images | with CFG | +0.203 (p=0.0047) |
+209:
+210: The correlations are small. Even in the statistically positive setting, the effect size is weak. This means CLIP score and likelihood are measuring different things: CLIP measures text-image alignment in a learned representation space, while likelihood measures density under the model's latent distribution. Higher likelihood does not reliably imply better CLIP alignment.
+211:
+212: Therefore, likelihood is useful as a density diagnostic, but it should not be treated as an automatic evaluation metric for prompt following or perceptual quality.
+
+FID reference sensitivity
+468: The reference set is another hidden source of variation. FID compares generated samples to a chosen set of real-image features, so changing that real set changes the target distribution. This is not just a constant offset. In one ImageNet-256 check, the exact same generated samples were scored against three reference sets: 50k validation images, a random 50k subset of training images, and the ADM/guided-diffusion ImageNet-256 reference batch, `VIRTUAL_imagenet256_labeled.npz`. Moving from the validation reference to a training-set reference changed different models in different directions: for one model, FID improved because its samples were closer to the training distribution; for another, FID worsened because its samples happened to sit closer to the validation distribution.
+469:
+470: | Input space | Val-50k | Train-50k | ADM/VIRTUAL `.npz` ref |
+471: | :---: | :---: | :---: | :---: |
+472: | RAE<sup class="footnote-ref"><a href="#fn:rae">33</a></sup> | 4.295 | 4.008 | 3.535 |
+473: | PAE<sup class="footnote-ref"><a href="#fn:pae">34</a></sup> | 2.976 | 3.539 | 2.889 |
+474: | VA-VAE<sup class="footnote-ref"><a href="#fn:vavae">35</a></sup> | 4.204 | 5.524 | 4.859 |
+475:
+476: This example separates two effects. First, reference size matters: going from 50k training images to the ADM/VIRTUAL training reference lowered FID consistently. Second, reference distribution matters: validation images and training images are not the same target, and the shift is model-dependent. The consequence can be severe enough to flip rankings. In the table above, VA-VAE looks slightly better than RAE against the validation reference, but RAE looks better against the training-based references. Therefore, a paper should not only report "FID"; it should say exactly which reference statistics were used.
+
+Real-real resampling
+500: Even if the model and reference distribution are fixed, a finite 50k reference has its own sampling variance. In 100 independent random 50k draws from ImageNet training images, the estimated FID floor varied as follows:
+501:
+502: | Reference | n | Mean | Std | Variance | Range |
+503: | :---: | :---: | :---: | :---: | :---: | :---: |
+504: | vs Val | 100 | 2.223 | 0.029 | 0.00084 | [2.137, 2.276] |
+505: | vs VIRTUAL | 100 | 0.857 | 0.011 | 0.00013 | [0.831, 0.880] |
+506: | vs JiT | 100 | 0.754 | 0.011 | 0.00012 | [0.726, 0.777] |
+507:
+508: The variance is small, but not zero. Around model FIDs of 3 to 5, this corresponds to fluctuations on the order of a few hundredths. Combined with the FID Lottery result, this makes tiny FID gaps hard to interpret. A difference of 0.05, 0.1, or even 0.2 may reflect the seed, the reference set, preprocessing, or sample count more than a meaningful change in generative behavior. In this regime, a small FID gap cannot suggest much by itself.

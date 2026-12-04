@@ -1,0 +1,434 @@
+[
+  {
+    "key": "heusel2017fid",
+    "arxiv_id": "1706.08500",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/1706.08500",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.1706.08500",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/1706.08500",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{heusel2018ganstrainedtimescaleupdate,\n      title={GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium}, \n      author={Martin Heusel and Hubert Ramsauer and Thomas Unterthiner and Bernhard Nessler and Sepp Hochreiter},\n      year={2018},\n      eprint={1706.08500},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/1706.08500}, \n}",
+    "doi_bibtex": "@article{https://doi.org/10.48550/arxiv.1706.08500,\n  doi = {10.48550/ARXIV.1706.08500},\n  url = {https://arxiv.org/abs/1706.08500},\n  author = {Heusel, Martin and Ramsauer, Hubert and Unterthiner, Thomas and Nessler, Bernhard and Hochreiter, Sepp},\n  keywords = {Machine Learning (cs.LG), Machine Learning (stat.ML), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium},\n  publisher = {arXiv},\n  year = {2017},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}\n",
+    "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+    "authors": [
+      "Heusel, Martin",
+      "Ramsauer, Hubert",
+      "Unterthiner, Thomas",
+      "Nessler, Bernhard",
+      "Hochreiter, Sepp"
+    ],
+    "submission_date": "2017/06/26",
+    "abstract": "Generative Adversarial Networks (GANs) excel at creating realistic images with complex models for which maximum likelihood is infeasible. However, the convergence of GAN training has still not been proved. We propose a two time-scale update rule (TTUR) for training GANs with stochastic gradient descent on arbitrary GAN loss functions. TTUR has an individual learning rate for both the discriminator and the generator. Using the theory of stochastic approximation, we prove that the TTUR converges under mild assumptions to a stationary local Nash equilibrium. The convergence carries over to the popular Adam optimization, for which we prove that it follows the dynamics of a heavy ball with friction and thus prefers flat minima in the objective landscape. For the evaluation of the performance of GANs at image generation, we introduce the \"Fréchet Inception Distance\" (FID) which captures the similarity of generated images to real ones better than the Inception Score. In experiments, TTUR improves learning for DCGANs and Improved Wasserstein GANs (WGAN-GP) outperforming conventional GAN training on CelebA, CIFAR-10, SVHN, LSUN Bedrooms, and the One Billion Word Benchmark.",
+    "year_note": "Used DOI registration year 2017 (original publication); arXiv BibTeX uses latest revision year 2018.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{heusel2017fid,\n      title={{GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium}}, \n      author={Martin Heusel and Hubert Ramsauer and Thomas Unterthiner and Bernhard Nessler and Sepp Hochreiter},\n      year={2017},\n      eprint={1706.08500},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/1706.08500}, \n      howpublished={arXiv:1706.08500},\n      doi={10.48550/arXiv.1706.08500},\n}\n"
+  },
+  {
+    "key": "chong2020bias",
+    "arxiv_id": "1911.07023",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/1911.07023",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.1911.07023",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/1911.07023",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{chong2020effectivelyunbiasedfidinception,\n      title={Effectively Unbiased FID and Inception Score and where to find them}, \n      author={Min Jin Chong and David Forsyth},\n      year={2020},\n      eprint={1911.07023},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/1911.07023}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.1911.07023,\n  doi = {10.48550/ARXIV.1911.07023},\n  url = {https://arxiv.org/abs/1911.07023},\n  author = {Chong, Min Jin and Forsyth, David},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), Machine Learning (cs.LG), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Effectively Unbiased FID and Inception Score and where to find them},\n  publisher = {arXiv},\n  year = {2019},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}\n",
+    "title": "Effectively Unbiased FID and Inception Score and where to find them",
+    "authors": [
+      "Chong, Min Jin",
+      "Forsyth, David"
+    ],
+    "submission_date": "2019/11/16",
+    "abstract": "This paper shows that two commonly used evaluation metrics for generative models, the Fréchet Inception Distance (FID) and the Inception Score (IS), are biased -- the expected value of the score computed for a finite sample set is not the true value of the score. Worse, the paper shows that the bias term depends on the particular model being evaluated, so model A may get a better score than model B simply because model A's bias term is smaller. This effect cannot be fixed by evaluating at a fixed number of samples. This means all comparisons using FID or IS as currently computed are unreliable.\nWe then show how to extrapolate the score to obtain an effectively bias-free estimate of scores computed with an infinite number of samples, which we term $\\overline{\\textrm{FID}}_\\infty$ and $\\overline{\\textrm{IS}}_\\infty$. In turn, this effectively bias-free estimate requires good estimates of scores with a finite number of samples. We show that using Quasi-Monte Carlo integration notably improves estimates of FID and IS for finite sample sets. Our extrapolated scores are simple, drop-in replacements for the finite sample scores. Additionally, we show that using low discrepancy sequence in GAN training offers small improvements in the resulting generator.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{chong2020bias,\n      title={{Effectively Unbiased FID and Inception Score and where to find them}}, \n      author={Min Jin Chong and David Forsyth},\n      year={2020},\n      eprint={1911.07023},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/1911.07023}, \n      howpublished={arXiv:1911.07023},\n      doi={10.48550/arXiv.1911.07023},\n}\n"
+  },
+  {
+    "key": "stein2023metrics",
+    "arxiv_id": "2306.04675",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2306.04675",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2306.04675",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2306.04675",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{stein2023exposingflawsgenerativemodel,\n      title={Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models}, \n      author={George Stein and Jesse C. Cresswell and Rasa Hosseinzadeh and Yi Sui and Brendan Leigh Ross and Valentin Villecroze and Zhaoyan Liu and Anthony L. Caterini and J. Eric T. Taylor and Gabriel Loaiza-Ganem},\n      year={2023},\n      eprint={2306.04675},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/2306.04675}, \n}",
+    "doi_bibtex": "@article{https://doi.org/10.48550/arxiv.2306.04675,\n  doi = {10.48550/ARXIV.2306.04675},\n  url = {https://arxiv.org/abs/2306.04675},\n  author = {Stein, George and Cresswell, Jesse C. and Hosseinzadeh, Rasa and Sui, Yi and Ross, Brendan Leigh and Villecroze, Valentin and Liu, Zhaoyan and Caterini, Anthony L. and Taylor, J. Eric T. and Loaiza-Ganem, Gabriel},\n  keywords = {Machine Learning (cs.LG), Computer Vision and Pattern Recognition (cs.CV), Machine Learning (stat.ML), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models},\n  publisher = {arXiv},\n  year = {2023},\n  copyright = {Creative Commons Attribution 4.0 International}\n}\n",
+    "title": "Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models",
+    "authors": [
+      "Stein, George",
+      "Cresswell, Jesse C.",
+      "Hosseinzadeh, Rasa",
+      "Sui, Yi",
+      "Ross, Brendan Leigh",
+      "Villecroze, Valentin",
+      "Liu, Zhaoyan",
+      "Caterini, Anthony L.",
+      "Taylor, J. Eric T.",
+      "Loaiza-Ganem, Gabriel"
+    ],
+    "submission_date": "2023/06/07",
+    "abstract": "We systematically study a wide variety of generative models spanning semantically-diverse image datasets to understand and improve the feature extractors and metrics used to evaluate them. Using best practices in psychophysics, we measure human perception of image realism for generated samples by conducting the largest experiment evaluating generative models to date, and find that no existing metric strongly correlates with human evaluations. Comparing to 17 modern metrics for evaluating the overall performance, fidelity, diversity, rarity, and memorization of generative models, we find that the state-of-the-art perceptual realism of diffusion models as judged by humans is not reflected in commonly reported metrics such as FID. This discrepancy is not explained by diversity in generated samples, though one cause is over-reliance on Inception-V3. We address these flaws through a study of alternative self-supervised feature extractors, find that the semantic information encoded by individual networks strongly depends on their training procedure, and show that DINOv2-ViT-L/14 allows for much richer evaluation of generative models. Next, we investigate data memorization, and find that generative models do memorize training examples on simple, smaller datasets like CIFAR10, but not necessarily on more complex datasets like ImageNet. However, our experiments show that current metrics do not properly detect memorization: none in the literature is able to separate memorization from other phenomena such as underfitting or mode shrinkage. To facilitate further development of generative models and their evaluation we release all generated image datasets, human evaluation data, and a modular library to compute 17 common metrics for 9 different encoders at this https URL.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{stein2023metrics,\n      title={{Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models}}, \n      author={George Stein and Jesse C. Cresswell and Rasa Hosseinzadeh and Yi Sui and Brendan Leigh Ross and Valentin Villecroze and Zhaoyan Liu and Anthony L. Caterini and J. Eric T. Taylor and Gabriel Loaiza-Ganem},\n      year={2023},\n      eprint={2306.04675},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/2306.04675}, \n      howpublished={arXiv:2306.04675},\n      doi={10.48550/arXiv.2306.04675},\n}\n"
+  },
+  {
+    "key": "parmar2022cleanfid",
+    "arxiv_id": "2104.11222",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2104.11222",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2104.11222",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2104.11222",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{parmar2022aliasedresizingsurprisingsubtleties,\n      title={On Aliased Resizing and Surprising Subtleties in GAN Evaluation}, \n      author={Gaurav Parmar and Richard Zhang and Jun-Yan Zhu},\n      year={2022},\n      eprint={2104.11222},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2104.11222}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2104.11222,\n  doi = {10.48550/ARXIV.2104.11222},\n  url = {https://arxiv.org/abs/2104.11222},\n  author = {Parmar, Gaurav and Zhang, Richard and Zhu, Jun-Yan},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), Graphics (cs.GR), Machine Learning (cs.LG), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {On Aliased Resizing and Surprising Subtleties in GAN Evaluation},\n  publisher = {arXiv},\n  year = {2021},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}\n",
+    "title": "On Aliased Resizing and Surprising Subtleties in GAN Evaluation",
+    "authors": [
+      "Parmar, Gaurav",
+      "Zhang, Richard",
+      "Zhu, Jun-Yan"
+    ],
+    "submission_date": "2021/04/22",
+    "abstract": "Metrics for evaluating generative models aim to measure the discrepancy between real and generated images. The often-used Frechet Inception Distance (FID) metric, for example, extracts \"high-level\" features using a deep network from the two sets. However, we find that the differences in \"low-level\" preprocessing, specifically image resizing and compression, can induce large variations and have unforeseen consequences. For instance, when resizing an image, e.g., with a bilinear or bicubic kernel, signal processing principles mandate adjusting prefilter width depending on the downsampling factor, to antialias to the appropriate bandwidth. However, commonly-used implementations use a fixed-width prefilter, resulting in aliasing artifacts. Such aliasing leads to corruptions in the feature extraction downstream. Next, lossy compression, such as JPEG, is commonly used to reduce the file size of an image. Although designed to minimally degrade the perceptual quality of an image, the operation also produces variations downstream. Furthermore, we show that if compression is used on real training images, FID can actually improve if the generated images are also subsequently compressed. This paper shows that choices in low-level image processing have been an underappreciated aspect of generative modeling. We identify and characterize variations in generative modeling development pipelines, provide recommendations based on signal processing principles, and release a reference implementation to facilitate future comparisons.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{parmar2022cleanfid,\n      title={{On Aliased Resizing and Surprising Subtleties in GAN Evaluation}}, \n      author={Gaurav Parmar and Richard Zhang and Jun-Yan Zhu},\n      year={2022},\n      eprint={2104.11222},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2104.11222}, \n      howpublished={arXiv:2104.11222},\n      doi={10.48550/arXiv.2104.11222},\n}\n"
+  },
+  {
+    "key": "ghosh2023geneval",
+    "arxiv_id": "2310.11513",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2310.11513",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2310.11513",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2310.11513",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{ghosh2023genevalobjectfocusedframeworkevaluating,\n      title={GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment}, \n      author={Dhruba Ghosh and Hanna Hajishirzi and Ludwig Schmidt},\n      year={2023},\n      eprint={2310.11513},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2310.11513}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2310.11513,\n  doi = {10.48550/ARXIV.2310.11513},\n  url = {https://arxiv.org/abs/2310.11513},\n  author = {Ghosh, Dhruba and Hajishirzi, Hanna and Schmidt, Ludwig},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), Machine Learning (cs.LG), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment},\n  publisher = {arXiv},\n  year = {2023},\n  copyright = {Creative Commons Attribution 4.0 International}\n}\n",
+    "title": "GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment",
+    "authors": [
+      "Ghosh, Dhruba",
+      "Hajishirzi, Hanna",
+      "Schmidt, Ludwig"
+    ],
+    "submission_date": "2023/10/17",
+    "abstract": "Recent breakthroughs in diffusion models, multimodal pretraining, and efficient finetuning have led to an explosion of text-to-image generative models. Given human evaluation is expensive and difficult to scale, automated methods are critical for evaluating the increasingly large number of new models. However, most current automated evaluation metrics like FID or CLIPScore only offer a holistic measure of image quality or image-text alignment, and are unsuited for fine-grained or instance-level analysis. In this paper, we introduce GenEval, an object-focused framework to evaluate compositional image properties such as object co-occurrence, position, count, and color. We show that current object detection models can be leveraged to evaluate text-to-image models on a variety of generation tasks with strong human agreement, and that other discriminative vision models can be linked to this pipeline to further verify properties like object color. We then evaluate several open-source text-to-image models and analyze their relative generative capabilities on our benchmark. We find that recent models demonstrate significant improvement on these tasks, though they are still lacking in complex capabilities such as spatial relations and attribute binding. Finally, we demonstrate how GenEval might be used to help discover existing failure modes, in order to inform development of the next generation of text-to-image models. Our code to run the GenEval framework is publicly available at this https URL.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{ghosh2023geneval,\n      title={{GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment}}, \n      author={Dhruba Ghosh and Hanna Hajishirzi and Ludwig Schmidt},\n      year={2023},\n      eprint={2310.11513},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2310.11513}, \n      howpublished={arXiv:2310.11513},\n      doi={10.48550/arXiv.2310.11513},\n}\n"
+  },
+  {
+    "key": "zheng2025rae",
+    "arxiv_id": "2510.11690",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2510.11690",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2510.11690",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2510.11690",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{zheng2025diffusiontransformersrepresentationautoencoders,\n      title={Diffusion Transformers with Representation Autoencoders}, \n      author={Boyang Zheng and Nanye Ma and Shengbang Tong and Saining Xie},\n      year={2025},\n      eprint={2510.11690},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2510.11690}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2510.11690,\n  doi = {10.48550/ARXIV.2510.11690},\n  url = {https://arxiv.org/abs/2510.11690},\n  author = {Zheng, Boyang and Ma, Nanye and Tong, Shengbang and Xie, Saining},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), Machine Learning (cs.LG), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Diffusion Transformers with Representation Autoencoders},\n  publisher = {arXiv},\n  year = {2025},\n  copyright = {Creative Commons Attribution 4.0 International}\n}\n",
+    "title": "Diffusion Transformers with Representation Autoencoders",
+    "authors": [
+      "Zheng, Boyang",
+      "Ma, Nanye",
+      "Tong, Shengbang",
+      "Xie, Saining"
+    ],
+    "submission_date": "2025/10/13",
+    "abstract": "Latent generative modeling, where a pretrained autoencoder maps pixels into a latent space for the diffusion process, has become the standard strategy for Diffusion Transformers (DiT); however, the autoencoder component has barely evolved. Most DiTs continue to rely on the original VAE encoder, which introduces several limitations: outdated backbones that compromise architectural simplicity, low-dimensional latent spaces that restrict information capacity, and weak representations that result from purely reconstruction-based training and ultimately limit generative quality. In this work, we explore replacing the VAE with pretrained representation encoders (e.g., DINO, SigLIP, MAE) paired with trained decoders, forming what we term Representation Autoencoders (RAEs). These models provide both high-quality reconstructions and semantically rich latent spaces, while allowing for a scalable transformer-based architecture. Since these latent spaces are typically high-dimensional, a key challenge is enabling diffusion transformers to operate effectively within them. We analyze the sources of this difficulty, propose theoretically motivated solutions, and validate them empirically. Our approach achieves faster convergence without auxiliary representation alignment losses. Using a DiT variant equipped with a lightweight, wide DDT head, we achieve strong image generation results on ImageNet: 1.51 FID at 256x256 (no guidance) and 1.13 at both 256x256 and 512x512 (with guidance). RAE offers clear advantages and should be the new default for diffusion transformer training.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{zheng2025rae,\n      title={{Diffusion Transformers with Representation Autoencoders}}, \n      author={Boyang Zheng and Nanye Ma and Shengbang Tong and Saining Xie},\n      year={2025},\n      eprint={2510.11690},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2510.11690}, \n      howpublished={arXiv:2510.11690},\n      doi={10.48550/arXiv.2510.11690},\n}\n"
+  },
+  {
+    "key": "yue2026pae",
+    "arxiv_id": "2605.07915",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2605.07915",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2605.07915",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2605.07915",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{yue2026mattersdiffusionfriendlylatentmanifold,\n      title={What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion}, \n      author={Zhengrong Yue and Taihang Hu and Mengting Chen and Haiyu Zhang and Zihao Pan and Tao Liu and Zikang Wang and Jinsong Lan and Xiaoyong Zhu and Bo Zheng and Yali Wang},\n      year={2026},\n      eprint={2605.07915},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2605.07915}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2605.07915,\n  doi = {10.48550/ARXIV.2605.07915},\n  url = {https://arxiv.org/abs/2605.07915},\n  author = {Yue, Zhengrong and Hu, Taihang and Chen, Mengting and Zhang, Haiyu and Pan, Zihao and Liu, Tao and Wang, Zikang and Lan, Jinsong and Zhu, Xiaoyong and Zheng, Bo and Wang, Yali},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion},\n  publisher = {arXiv},\n  year = {2026},\n  copyright = {Creative Commons Attribution 4.0 International}\n}\n",
+    "title": "What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion",
+    "authors": [
+      "Yue, Zhengrong",
+      "Hu, Taihang",
+      "Chen, Mengting",
+      "Zhang, Haiyu",
+      "Pan, Zihao",
+      "Liu, Tao",
+      "Wang, Zikang",
+      "Lan, Jinsong",
+      "Zhu, Xiaoyong",
+      "Zheng, Bo",
+      "Wang, Yali"
+    ],
+    "submission_date": "2026/05/08",
+    "abstract": "Tokenizers are a crucial component of latent diffusion models, as they define the latent space in which diffusion models operate. However, existing tokenizers are primarily designed to improve reconstruction fidelity or inherit pretrained representations, leaving unclear what kind of latent space is truly friendly for generative modeling. In this paper, we study this question from the perspective of latent manifold organization. By constructing controlled tokenizer variants, we identify three key properties of a diffusion-friendly latent manifold: coherent spatial structure, local manifold continuity, and global manifold semantics. We find that these properties are more consistent with downstream generation quality than reconstruction fidelity. Motivated by this finding, we propose the Prior-Aligned AutoEncoder (PAE), which explicitly shapes the latent manifold instead of leaving diffusion-friendly manifold to emerge indirectly from reconstruction or inheritance. Specifically, PAE leverages refined priors derived from VFMs and perturbation-based regularization to turn spatial structure, local continuity, and global semantics into explicit training objectives. On ImageNet 256x256, PAE improves both training efficiency and generation quality over existing tokenizers, reaching performance comparable to RAE with up to 13x faster convergence under the same training setup and achieving a new state-of-the-art gFID of 1.03. These results highlight the importance of organizing the latent manifold for latent diffusion models.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{yue2026pae,\n      title={{What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion}}, \n      author={Zhengrong Yue and Taihang Hu and Mengting Chen and Haiyu Zhang and Zihao Pan and Tao Liu and Zikang Wang and Jinsong Lan and Xiaoyong Zhu and Bo Zheng and Yali Wang},\n      year={2026},\n      eprint={2605.07915},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2605.07915}, \n      howpublished={arXiv:2605.07915},\n      doi={10.48550/arXiv.2605.07915},\n}\n"
+  },
+  {
+    "key": "yao2025vavae",
+    "arxiv_id": "2501.01423",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2501.01423",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2501.01423",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2501.01423",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{yao2025reconstructionvsgenerationtaming,\n      title={Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models}, \n      author={Jingfeng Yao and Bin Yang and Xinggang Wang},\n      year={2025},\n      eprint={2501.01423},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2501.01423}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2501.01423,\n  doi = {10.48550/ARXIV.2501.01423},\n  url = {https://arxiv.org/abs/2501.01423},\n  author = {Yao, Jingfeng and Yang, Bin and Wang, Xinggang},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), Machine Learning (cs.LG), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models},\n  publisher = {arXiv},\n  year = {2025},\n  copyright = {Creative Commons Attribution Non Commercial Share Alike 4.0 International}\n}\n",
+    "title": "Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models",
+    "authors": [
+      "Yao, Jingfeng",
+      "Yang, Bin",
+      "Wang, Xinggang"
+    ],
+    "submission_date": "2025/01/02",
+    "abstract": "Latent diffusion models with Transformer architectures excel at generating high-fidelity images. However, recent studies reveal an optimization dilemma in this two-stage design: while increasing the per-token feature dimension in visual tokenizers improves reconstruction quality, it requires substantially larger diffusion models and more training iterations to achieve comparable generation performance. Consequently, existing systems often settle for sub-optimal solutions, either producing visual artifacts due to information loss within tokenizers or failing to converge fully due to expensive computation costs. We argue that this dilemma stems from the inherent difficulty in learning unconstrained high-dimensional latent spaces. To address this, we propose aligning the latent space with pre-trained vision foundation models when training the visual tokenizers. Our proposed VA-VAE (Vision foundation model Aligned Variational AutoEncoder) significantly expands the reconstruction-generation frontier of latent diffusion models, enabling faster convergence of Diffusion Transformers (DiT) in high-dimensional latent spaces. To exploit the full potential of VA-VAE, we build an enhanced DiT baseline with improved training strategies and architecture designs, termed LightningDiT. The integrated system achieves state-of-the-art (SOTA) performance on ImageNet 256x256 generation with an FID score of 1.35 while demonstrating remarkable training efficiency by reaching an FID score of 2.11 in just 64 epochs--representing an over 21 times convergence speedup compared to the original DiT. Models and codes are available at: this https URL.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{yao2025vavae,\n      title={{Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models}}, \n      author={Jingfeng Yao and Bin Yang and Xinggang Wang},\n      year={2025},\n      eprint={2501.01423},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2501.01423}, \n      howpublished={arXiv:2501.01423},\n      doi={10.48550/arXiv.2501.01423},\n}\n"
+  },
+  {
+    "key": "hu2024ella",
+    "arxiv_id": "2403.05135",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2403.05135",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2403.05135",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2403.05135",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{hu2024ellaequipdiffusionmodels,\n      title={ELLA: Equip Diffusion Models with LLM for Enhanced Semantic Alignment}, \n      author={Xiwei Hu and Rui Wang and Yixiao Fang and Bin Fu and Pei Cheng and Gang Yu},\n      year={2024},\n      eprint={2403.05135},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2403.05135}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2403.05135,\n  doi = {10.48550/ARXIV.2403.05135},\n  url = {https://arxiv.org/abs/2403.05135},\n  author = {Hu, Xiwei and Wang, Rui and Fang, Yixiao and Fu, Bin and Cheng, Pei and Yu, Gang},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {ELLA: Equip Diffusion Models with LLM for Enhanced Semantic Alignment},\n  publisher = {arXiv},\n  year = {2024},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}\n",
+    "title": "ELLA: Equip Diffusion Models with LLM for Enhanced Semantic Alignment",
+    "authors": [
+      "Hu, Xiwei",
+      "Wang, Rui",
+      "Fang, Yixiao",
+      "Fu, Bin",
+      "Cheng, Pei",
+      "Yu, Gang"
+    ],
+    "submission_date": "2024/03/08",
+    "abstract": "Diffusion models have demonstrated remarkable performance in the domain of text-to-image generation. However, most widely used models still employ CLIP as their text encoder, which constrains their ability to comprehend dense prompts, encompassing multiple objects, detailed attributes, complex relationships, long-text alignment, etc. In this paper, we introduce an Efficient Large Language Model Adapter, termed ELLA, which equips text-to-image diffusion models with powerful Large Language Models (LLM) to enhance text alignment without training of either U-Net or LLM. To seamlessly bridge two pre-trained models, we investigate a range of semantic alignment connector designs and propose a novel module, the Timestep-Aware Semantic Connector (TSC), which dynamically extracts timestep-dependent conditions from LLM. Our approach adapts semantic features at different stages of the denoising process, assisting diffusion models in interpreting lengthy and intricate prompts over sampling timesteps. Additionally, ELLA can be readily incorporated with community models and tools to improve their prompt-following capabilities. To assess text-to-image models in dense prompt following, we introduce Dense Prompt Graph Benchmark (DPG-Bench), a challenging benchmark consisting of 1K dense prompts. Extensive experiments demonstrate the superiority of ELLA in dense prompt following compared to state-of-the-art methods, particularly in multiple object compositions involving diverse attributes and relationships.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{hu2024ella,\n      title={{ELLA: Equip Diffusion Models with LLM for Enhanced Semantic Alignment}}, \n      author={Xiwei Hu and Rui Wang and Yixiao Fang and Bin Fu and Pei Cheng and Gang Yu},\n      year={2024},\n      eprint={2403.05135},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2403.05135}, \n      howpublished={arXiv:2403.05135},\n      doi={10.48550/arXiv.2403.05135},\n}\n"
+  },
+  {
+    "key": "kamath2025geneval2",
+    "arxiv_id": "2512.16853",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2512.16853",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2512.16853",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2512.16853",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{kamath2025geneval2addressingbenchmark,\n      title={GenEval 2: Addressing Benchmark Drift in Text-to-Image Evaluation}, \n      author={Amita Kamath and Kai-Wei Chang and Ranjay Krishna and Luke Zettlemoyer and Yushi Hu and Marjan Ghazvininejad},\n      year={2025},\n      eprint={2512.16853},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2512.16853}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2512.16853,\n  doi = {10.48550/ARXIV.2512.16853},\n  url = {https://arxiv.org/abs/2512.16853},\n  author = {Kamath, Amita and Chang, Kai-Wei and Krishna, Ranjay and Zettlemoyer, Luke and Hu, Yushi and Ghazvininejad, Marjan},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), Artificial Intelligence (cs.AI), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {GenEval 2: Addressing Benchmark Drift in Text-to-Image Evaluation},\n  publisher = {arXiv},\n  year = {2025},\n  copyright = {Creative Commons Attribution Non Commercial Share Alike 4.0 International}\n}\n",
+    "title": "GenEval 2: Addressing Benchmark Drift in Text-to-Image Evaluation",
+    "authors": [
+      "Kamath, Amita",
+      "Chang, Kai-Wei",
+      "Krishna, Ranjay",
+      "Zettlemoyer, Luke",
+      "Hu, Yushi",
+      "Ghazvininejad, Marjan"
+    ],
+    "submission_date": "2025/12/18",
+    "abstract": "Automating Text-to-Image (T2I) model evaluation is challenging; a judge model must be used to score correctness, and test prompts must be selected to be challenging for current T2I models but not the judge. We argue that satisfying these constraints can lead to benchmark drift over time, where the static benchmark judges fail to keep up with newer model capabilities. We show that benchmark drift is a significant problem for GenEval, one of the most popular T2I benchmarks. Although GenEval was well-aligned with human judgment at the time of its release, it has drifted far from human judgment over time -- resulting in an absolute error of as much as 17.7% for current models. This level of drift strongly suggests that GenEval has been saturated for some time, as we verify via a large-scale human study. To help fill this benchmarking gap, we introduce a new benchmark, GenEval 2, with improved coverage of primitive visual concepts and higher degrees of compositionality, which we show is more challenging for current models. We also introduce Soft-TIFA, an evaluation method for GenEval 2 that combines judgments for visual primitives, which we show is more well-aligned with human judgment and argue is less likely to drift from human-alignment over time (as compared to more holistic judges such as VQAScore). Although we hope GenEval 2 will provide a strong benchmark for many years, avoiding benchmark drift is far from guaranteed and our work, more generally, highlights the importance of continual audits and improvement for T2I and related automated model evaluation benchmarks.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{kamath2025geneval2,\n      title={{GenEval 2: Addressing Benchmark Drift in Text-to-Image Evaluation}}, \n      author={Amita Kamath and Kai-Wei Chang and Ranjay Krishna and Luke Zettlemoyer and Yushi Hu and Marjan Ghazvininejad},\n      year={2025},\n      eprint={2512.16853},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2512.16853}, \n      howpublished={arXiv:2512.16853},\n      doi={10.48550/arXiv.2512.16853},\n}\n"
+  },
+  {
+    "key": "radford2021clip",
+    "arxiv_id": "2103.00020",
+    "metadata_sources": {
+      "bibtex": {
+        "url": "https://arxiv.org/bibtex/2103.00020",
+        "status": 200
+      },
+      "doi_bibtex": {
+        "url": "https://doi.org/10.48550/arXiv.2103.00020",
+        "status": 200
+      },
+      "abstract": {
+        "url": "https://arxiv.org/abs/2103.00020",
+        "status": 200
+      }
+    },
+    "bibtex": "@misc{radford2021learningtransferablevisualmodels,\n      title={Learning Transferable Visual Models From Natural Language Supervision}, \n      author={Alec Radford and Jong Wook Kim and Chris Hallacy and Aditya Ramesh and Gabriel Goh and Sandhini Agarwal and Girish Sastry and Amanda Askell and Pamela Mishkin and Jack Clark and Gretchen Krueger and Ilya Sutskever},\n      year={2021},\n      eprint={2103.00020},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2103.00020}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2103.00020,\n  doi = {10.48550/ARXIV.2103.00020},\n  url = {https://arxiv.org/abs/2103.00020},\n  author = {Radford, Alec and Kim, Jong Wook and Hallacy, Chris and Ramesh, Aditya and Goh, Gabriel and Agarwal, Sandhini and Sastry, Girish and Askell, Amanda and Mishkin, Pamela and Clark, Jack and Krueger, Gretchen and Sutskever, Ilya},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), Machine Learning (cs.LG), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Learning Transferable Visual Models From Natural Language Supervision},\n  publisher = {arXiv},\n  year = {2021},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}\n",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "authors": [
+      "Radford, Alec",
+      "Kim, Jong Wook",
+      "Hallacy, Chris",
+      "Ramesh, Aditya",
+      "Goh, Gabriel",
+      "Agarwal, Sandhini",
+      "Sastry, Girish",
+      "Askell, Amanda",
+      "Mishkin, Pamela",
+      "Clark, Jack",
+      "Krueger, Gretchen",
+      "Sutskever, Ilya"
+    ],
+    "submission_date": "2021/02/26",
+    "abstract": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. This restricted form of supervision limits their generality and usability since additional labeled data is needed to specify any other visual concept. Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision. We demonstrate that the simple pre-training task of predicting which caption goes with which image is an efficient and scalable way to learn SOTA image representations from scratch on a dataset of 400 million (image, text) pairs collected from the internet. After pre-training, natural language is used to reference learned visual concepts (or describe new ones) enabling zero-shot transfer of the model to downstream tasks. We study the performance of this approach by benchmarking on over 30 different existing computer vision datasets, spanning tasks such as OCR, action recognition in videos, geo-localization, and many types of fine-grained object classification. The model transfers non-trivially to most tasks and is often competitive with a fully supervised baseline without the need for any dataset specific training. For instance, we match the accuracy of the original ResNet-50 on ImageNet zero-shot without needing to use any of the 1.28 million training examples it was trained on. We release our code and pre-trained model weights at this https URL.",
+    "verification": "Verified title and complete authors against arXiv abstract page; fetched BibTeX from both arXiv and DOI negotiation.",
+    "bibtex_final": "@misc{radford2021clip,\n      title={{Learning Transferable Visual Models From Natural Language Supervision}}, \n      author={Alec Radford and Jong Wook Kim and Chris Hallacy and Aditya Ramesh and Gabriel Goh and Sandhini Agarwal and Girish Sastry and Amanda Askell and Pamela Mishkin and Jack Clark and Gretchen Krueger and Ilya Sutskever},\n      year={2021},\n      eprint={2103.00020},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2103.00020}, \n      howpublished={arXiv:2103.00020},\n      doi={10.48550/arXiv.2103.00020},\n}\n"
+  },
+  {
+    "key": "stability2024sd35",
+    "title": "Stable Diffusion 3.5 Large",
+    "author": "Stability AI",
+    "year": "2024",
+    "metadata_sources": {
+      "model_card": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large",
+      "model_metadata": "https://huggingface.co/api/models/stabilityai/stable-diffusion-3.5-large"
+    },
+    "created_at": "2024-10-22T07:29:57.000Z",
+    "verification": "Bibliography generated from public official model-card title and developer attribution, and public Hugging Face creation timestamp. Raw file was gated (401); public HTML card read successfully.",
+    "bibtex_final": "@misc{stability2024sd35,\n  author = {{Stability AI}},\n  title = {{Stable Diffusion 3.5 Large: Model Card}},\n  year = {2024},\n  howpublished = {Hugging Face},\n  url = {https://huggingface.co/stabilityai/stable-diffusion-3.5-large},\n  note = {Accessed December 1, 2026}\n}\n"
+  },
+  {
+    "key": "stability2024sd35turbo",
+    "title": "Stable Diffusion 3.5 Large Turbo",
+    "author": "Stability AI",
+    "year": "2024",
+    "metadata_sources": {
+      "model_card": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large-turbo",
+      "model_metadata": "https://huggingface.co/api/models/stabilityai/stable-diffusion-3.5-large-turbo"
+    },
+    "created_at": "2024-10-22T07:32:47.000Z",
+    "verification": "Bibliography generated from public official model-card title and developer attribution, and public Hugging Face creation timestamp. Raw file was gated (401); public HTML card read successfully.",
+    "bibtex_final": "@misc{stability2024sd35turbo,\n  author = {{Stability AI}},\n  title = {{Stable Diffusion 3.5 Large Turbo: Model Card}},\n  year = {2024},\n  howpublished = {Hugging Face},\n  url = {https://huggingface.co/stabilityai/stable-diffusion-3.5-large-turbo},\n  note = {Accessed December 1, 2026}\n}\n"
+  },
+  {
+    "key": "wang2026struggling",
+    "title": "Struggling Toward Generative Model Evaluation",
+    "author": "Wang, Yifei and Wu, Xiaoyu and Wei, Chen",
+    "year": "2026",
+    "metadata_sources": {
+      "official_blog": "https://a-little-hoof.github.io/blog/how-to-evaluate-your-generative-model/"
+    },
+    "verification": "BibTeX copied programmatically from the author-provided Please Cite block on the official blog.",
+    "provenance_note": "Collaborative source research by Yifei Wang, Xiaoyu Wu, and Chen Wei; citing it does not establish sole original experimentation by the course-report author.",
+    "bibtex_final": "@misc{wang2026struggling,\n  title = {Struggling Toward Generative Model Evaluation},\n  author = {Wang, Yifei and Wu, Xiaoyu and Wei, Chen},\n  year = {2026},\n  url = {https://a-little-hoof.github.io/blog/how-to-evaluate-your-generative-model/},\n  note = {Blog post}\n}"
+  },
+  {
+    "key": "chen2021codex",
+    "arxiv_id": "2107.03374",
+    "title": "Evaluating Large Language Models Trained on Code",
+    "year": "2021",
+    "metadata_sources": {
+      "bibtex": "https://arxiv.org/bibtex/2107.03374",
+      "doi_bibtex": "https://doi.org/10.48550/arXiv.2107.03374",
+      "paper": "https://arxiv.org/html/2107.03374v2"
+    },
+    "bibtex": "@misc{chen2021evaluatinglargelanguagemodels,\n      title={Evaluating Large Language Models Trained on Code}, \n      author={Mark Chen and Jerry Tworek and Heewoo Jun and Qiming Yuan and Henrique Ponde de Oliveira Pinto and Jared Kaplan and Harri Edwards and Yuri Burda and Nicholas Joseph and Greg Brockman and Alex Ray and Raul Puri and Gretchen Krueger and Michael Petrov and Heidy Khlaaf and Girish Sastry and Pamela Mishkin and Brooke Chan and Scott Gray and Nick Ryder and Mikhail Pavlov and Alethea Power and Lukasz Kaiser and Mohammad Bavarian and Clemens Winter and Philippe Tillet and Felipe Petroski Such and Dave Cummings and Matthias Plappert and Fotios Chantzis and Elizabeth Barnes and Ariel Herbert-Voss and William Hebgen Guss and Alex Nichol and Alex Paino and Nikolas Tezak and Jie Tang and Igor Babuschkin and Suchir Balaji and Shantanu Jain and William Saunders and Christopher Hesse and Andrew N. Carr and Jan Leike and Josh Achiam and Vedant Misra and Evan Morikawa and Alec Radford and Matthew Knight and Miles Brundage and Mira Murati and Katie Mayer and Peter Welinder and Bob McGrew and Dario Amodei and Sam McCandlish and Ilya Sutskever and Wojciech Zaremba},\n      year={2021},\n      eprint={2107.03374},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/2107.03374}, \n}",
+    "doi_bibtex": "@misc{https://doi.org/10.48550/arxiv.2107.03374,\n  doi = {10.48550/ARXIV.2107.03374},\n  url = {https://arxiv.org/abs/2107.03374},\n  author = {Chen, Mark and Tworek, Jerry and Jun, Heewoo and Yuan, Qiming and Pinto, Henrique Ponde de Oliveira and Kaplan, Jared and Edwards, Harri and Burda, Yuri and Joseph, Nicholas and Brockman, Greg and Ray, Alex and Puri, Raul and Krueger, Gretchen and Petrov, Michael and Khlaaf, Heidy and Sastry, Girish and Mishkin, Pamela and Chan, Brooke and Gray, Scott and Ryder, Nick and Pavlov, Mikhail and Power, Alethea and Kaiser, Lukasz and Bavarian, Mohammad and Winter, Clemens and Tillet, Philippe and Such, Felipe Petroski and Cummings, Dave and Plappert, Matthias and Chantzis, Fotios and Barnes, Elizabeth and Herbert-Voss, Ariel and Guss, William Hebgen and Nichol, Alex and Paino, Alex and Tezak, Nikolas and Tang, Jie and Babuschkin, Igor and Balaji, Suchir and Jain, Shantanu and Saunders, William and Hesse, Christopher and Carr, Andrew N. and Leike, Jan and Achiam, Josh and Misra, Vedant and Morikawa, Evan and Radford, Alec and Knight, Matthew and Brundage, Miles and Murati, Mira and Mayer, Katie and Welinder, Peter and McGrew, Bob and Amodei, Dario and McCandlish, Sam and Sutskever, Ilya and Zaremba, Wojciech},\n  keywords = {Machine Learning (cs.LG), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Evaluating Large Language Models Trained on Code},\n  publisher = {arXiv},\n  year = {2021},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}\n",
+    "verification": "Bibliography fetched from arXiv and DOI. Paper section 2.1 Eq. (1) explicitly defines the unbiased estimator; Appendix A proves unbiasedness.",
+    "supported_claim": "For n>=k independent samples and c successes, estimated pass@k = 1 - C(n-c,k)/C(n,k), averaged over problems. Plug-in 1-(1-c/n)^k is biased.",
+    "bibtex_final": "@misc{chen2021codex,\n      title={{Evaluating Large Language Models Trained on Code}}, \n      author={Mark Chen and Jerry Tworek and Heewoo Jun and Qiming Yuan and Henrique Ponde de Oliveira Pinto and Jared Kaplan and Harri Edwards and Yuri Burda and Nicholas Joseph and Greg Brockman and Alex Ray and Raul Puri and Gretchen Krueger and Michael Petrov and Heidy Khlaaf and Girish Sastry and Pamela Mishkin and Brooke Chan and Scott Gray and Nick Ryder and Mikhail Pavlov and Alethea Power and Lukasz Kaiser and Mohammad Bavarian and Clemens Winter and Philippe Tillet and Felipe Petroski Such and Dave Cummings and Matthias Plappert and Fotios Chantzis and Elizabeth Barnes and Ariel Herbert-Voss and William Hebgen Guss and Alex Nichol and Alex Paino and Nikolas Tezak and Jie Tang and Igor Babuschkin and Suchir Balaji and Shantanu Jain and William Saunders and Christopher Hesse and Andrew N. Carr and Jan Leike and Josh Achiam and Vedant Misra and Evan Morikawa and Alec Radford and Matthew Knight and Miles Brundage and Mira Murati and Katie Mayer and Peter Welinder and Bob McGrew and Dario Amodei and Sam McCandlish and Ilya Sutskever and Wojciech Zaremba},\n      year={2021},\n      eprint={2107.03374},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/2107.03374}, \n      howpublished={arXiv:2107.03374},\n      doi={10.48550/arXiv.2107.03374},\n}"
+  },
+  {
+    "key": "deng2009imagenet",
+    "title": "ImageNet: A large-scale hierarchical image database",
+    "year": "2009",
+    "metadata_sources": {
+      "publisher_doi": "https://doi.org/10.1109/CVPR.2009.5206848",
+      "official_dataset_paper": "https://image-net.org/static_files/papers/imagenet_cvpr09.pdf",
+      "author_hosted_paper": "https://cs.stanford.edu/groups/vision/pdf/ImageNet_CVPR2009.pdf"
+    },
+    "bibtex": " @inproceedings{Deng_2009, title={ImageNet: A large-scale hierarchical image database}, url={http://dx.doi.org/10.1109/CVPR.2009.5206848}, DOI={10.1109/cvpr.2009.5206848}, booktitle={2009 IEEE Conference on Computer Vision and Pattern Recognition}, publisher={IEEE}, author={Deng, Jia and Dong, Wei and Socher, Richard and Li, Li-Jia and Kai Li and Li Fei-Fei}, year={2009}, month=June, pages={248–255} }\n",
+    "verification": "Bibliographic metadata fetched by DOI content negotiation from IEEE/CrossRef. Title and authors independently verified from the first page of the author-hosted Stanford paper.",
+    "bibtex_final": "@inproceedings{deng2009imagenet, title={{ImageNet: A Large-Scale Hierarchical Image Database}}, url={http://dx.doi.org/10.1109/CVPR.2009.5206848}, DOI={10.1109/cvpr.2009.5206848}, booktitle={2009 IEEE Conference on Computer Vision and Pattern Recognition}, publisher={IEEE}, author={Deng, Jia and Dong, Wei and Socher, Richard and Li, Li-Jia and Kai Li and Li Fei-Fei}, year={2009}, month=jun, pages={248--255} }\n",
+    "source_availability_note": "image-net.org connection failed; author-hosted Stanford copy succeeded.",
+    "paper_first_page_header": "ImageNet: A Large-Scale Hierarchical Image Database\nJia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li and Li Fei-Fei\nDept. of Computer Science, Princeton University, USA\n{jiadeng, wdong, rsocher, jial, li, feifeili}@cs.princeton.edu\nAbstract\nThe explosion of image data on the Internet has the po-\ntential to foster more sophisticated and robust models and\nalgorithms to index, retrieve, organize"
+  }
+]

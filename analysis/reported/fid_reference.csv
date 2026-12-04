@@ -1,0 +1,4 @@
+input_space,val_50k,train_50k,adm_virtual,source_line
+RAE,4.295,4.008,3.535,472
+PAE,2.976,3.539,2.889,473
+VA-VAE,4.204,5.524,4.859,474
