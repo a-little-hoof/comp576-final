@@ -1,0 +1,53 @@
+{
+  "source_commit": "e8b6fd39cc5091a383b68011ae3a780817cde61d",
+  "files": [
+    {
+      "relative_path": "scripts/sd35m_geneval2_bestofn_generate.py",
+      "source_path": "/scratch/yw251/comp576/.runtime/final-report-github/scripts/sd35m_geneval2_bestofn_generate.py",
+      "source_git_commit": "e8b6fd39cc5091a383b68011ae3a780817cde61d",
+      "source_git_blob": "61eb0b31bc059c6eec17bc76f96cb8ae5430a2f7",
+      "sha256": "6806454c1b467144dd5ff64359661c345b2a82d5e05b3edff1ce18ccfa2994f5",
+      "bytes": 3180,
+      "classification": "original source or benchmark resource; not decompiled",
+      "validation": "sha256-byte-identical; ast.parse passed",
+      "integrated_sha256": "b8d68dc1c9c4731655a6c1553434bccb77dd962f865158da0734f33b2d94bc1e",
+      "modified_for_portability": true
+    },
+    {
+      "relative_path": "scripts/sd35m_geneval2_bestofn_eval.py",
+      "source_path": "/scratch/yw251/comp576/.runtime/final-report-github/scripts/sd35m_geneval2_bestofn_eval.py",
+      "source_git_commit": "e8b6fd39cc5091a383b68011ae3a780817cde61d",
+      "source_git_blob": "0ec29a5d38a0f65b4f9535489323b90f783b5f0d",
+      "sha256": "608574ceb07eddbd0a6c4c08f827d9214072467982f8d0daea56dbc935498569",
+      "bytes": 11145,
+      "classification": "original source or benchmark resource; not decompiled",
+      "validation": "sha256-byte-identical; ast.parse passed",
+      "integrated_sha256": "ec8fd12a82fe4876e9e99f46f5a375fad36aba0dc9a18fc071c001abdec19262",
+      "modified_for_portability": true
+    },
+    {
+      "relative_path": "GenEval2-main/LICENSE",
+      "source_path": "/scratch/yw251/comp576/.runtime/final-report-github/GenEval2-main/LICENSE",
+      "source_git_commit": "e8b6fd39cc5091a383b68011ae3a780817cde61d",
+      "source_git_blob": "35cbd607a669fb1d371578ea65fdf73cfb93c2b0",
+      "sha256": "ee6c684e7f3c319ffed9964a27e334a469d7f01b32abf5530de067a488901f68",
+      "bytes": 1380,
+      "classification": "original source or benchmark resource; not decompiled",
+      "validation": "sha256-byte-identical",
+      "integrated_sha256": "ee6c684e7f3c319ffed9964a27e334a469d7f01b32abf5530de067a488901f68",
+      "modified_for_portability": false
+    },
+    {
+      "relative_path": "GenEval2-main/geneval2_data.jsonl",
+      "source_path": "/scratch/yw251/comp576/.runtime/final-report-github/GenEval2-main/geneval2_data.jsonl",
+      "source_git_commit": "e8b6fd39cc5091a383b68011ae3a780817cde61d",
+      "source_git_blob": "823f48414446157fe252f92e3c60c803c33c303c",
+      "sha256": "09233adbc9f877fba205f1a20efa4a8640e7e62a91dfd55893562bed8a928e43",
+      "bytes": 423220,
+      "classification": "original source or benchmark resource; not decompiled",
+      "validation": "sha256-byte-identical",
+      "integrated_sha256": "09233adbc9f877fba205f1a20efa4a8640e7e62a91dfd55893562bed8a928e43",
+      "modified_for_portability": false
+    }
+  ]
+}

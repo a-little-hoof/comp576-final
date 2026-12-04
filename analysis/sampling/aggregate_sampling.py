@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute GenEval2 expected best-of-k from recovered per-image score pools.
+"""Compute GenEval2 expected best-of-k from per-image score pools.
 
 Requires NumPy. No model inference or image generation is performed.
 """
@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 
 
-DEFAULT_ARCHIVE = "/rhf/allocations/cw220/yw251/diffusion-pass-k-results"
+DEFAULT_ARCHIVE = "runs"
 BUDGETS = [1, 2, 4, 8, 16, 32, 64, 128, 256]
 
 
@@ -34,6 +34,22 @@ def read_shards(folder, prefix, manifest):
                          "sha256": digest(path), "prompt_count": len(data)})
     assert set(merged) == {str(i) for i in range(800)}, folder
     return merged
+
+
+def audit_optional_duplicate(original_folder, duplicate_folder):
+    """Check historical n256 aliases when present; fresh runs need no alias."""
+    duplicate_files = []
+    if duplicate_folder.exists():
+        for source in sorted(original_folder.glob("*_shard*.json")):
+            if source.name.startswith(("scores_", "atoms_")):
+                duplicate = duplicate_folder / source.name
+                original_hash, duplicate_hash = digest(source), digest(duplicate)
+                duplicate_files.append({"file": source.name,
+                                        "sha256_n64": original_hash,
+                                        "sha256_n256": duplicate_hash,
+                                        "identical": original_hash == duplicate_hash})
+        assert all(x["identical"] for x in duplicate_files)
+    return duplicate_files
 
 
 def expected_max_weights(n):
@@ -77,11 +93,12 @@ def main():
                 "bootstrap": {"method": "paired prompt bootstrap, percentile 95% pointwise interval",
                               "replicates": args.bootstrap_replicates,
                               "seed": args.bootstrap_seed,
-                              "limitations": "Conditions on recovered sample pools; no sample-level, scorer, or training-seed uncertainty; not simultaneous intervals."},
+                              "limitations": "Conditions on supplied sample pools; no sample-level, scorer, or training-seed uncertainty; not simultaneous intervals."},
                 "models": {}, "sources": []}
     protocol_sources = [
         args.archive / "README.md",
-        Path("/scratch/yw251/diffusion-pass-k/scripts/sd35m_geneval2_bestofn_eval.py"),
+        Path(__file__).resolve().parents[2]
+        / "experiments/sampling/scripts/sd35m_geneval2_bestofn_eval.py",
     ]
     manifest["protocol_sources"] = [
         {"path": str(path), "sha256": digest(path), "bytes": path.stat().st_size}
@@ -156,28 +173,20 @@ def main():
                                  "ci95_lower_pp": float(100 * lower[j]),
                                  "ci95_upper_pp": float(100 * upper[j])})
 
-    # The misleading n256 Turbo folder contains exactly the same score/atom shards.
+    # Historical archives may contain an n256-named alias of the n64 Turbo pool.
     turbo_root = args.archive / "outputs/sd35lt_geneval2_bestofn"
     duplicate_folder = turbo_root / "sd35lt_steps4_cfg0.0_n256_r1024"
     original_folder = turbo_root / "sd35lt_steps4_cfg0.0_n64_r1024"
-    duplicate_files = []
-    for source in sorted(original_folder.glob("*_shard*.json")):
-        if source.name.startswith(("scores_", "atoms_")):
-            duplicate = duplicate_folder / source.name
-            duplicate_files.append({"file": source.name,
-                                    "sha256_n64": digest(source),
-                                    "sha256_n256": digest(duplicate),
-                                    "identical": digest(source) == digest(duplicate)})
-    assert all(x["identical"] for x in duplicate_files)
-    manifest["turbo_n256_duplicate_audit"] = duplicate_files
+    manifest["turbo_n256_duplicate_audit"] = audit_optional_duplicate(
+        original_folder, duplicate_folder)
     manifest["notes"] = [
         "GM is geometric mean of saved atomic VQA answer-probability scores; AM is their arithmetic mean.",
         "The original scorer sums probabilities of listed accepted answer-token variants. No new scoring is performed.",
         "Tiny score overshoots above one (<1e-6) are retained to preserve original scores.",
         "Historical result text files use maximum over first k samples. They are not the estimator reported here.",
-        "Turbo has only 64 samples per prompt, including the folder named n256. Comparisons stop at k=64.",
+        "Turbo has 64 samples per prompt. Comparisons stop at k=64; historical n256 aliases are checked only if present.",
         "Equal k is a matched sample budget, not equal neural-function evaluations or wall-clock compute.",
-        "Archived images are unavailable; this reanalysis verifies score aggregation, not image-to-score correctness.",
+        "This step verifies score aggregation; image generation and image-to-score evaluation are separate pipeline stages.",
     ]
     write_csv(args.out / "curves_dense.csv", dense_rows)
     write_csv(args.out / "curves_summary.csv", summary_rows)

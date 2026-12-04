@@ -1,4 +1,4 @@
-.venv/
+.venv*/
 __pycache__/
 *.pyc
 *.aux
@@ -8,3 +8,5 @@ __pycache__/
 *.out
 *.synctex.gz
 figures/*.png
+runs/
+outputs/

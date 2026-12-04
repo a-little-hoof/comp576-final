@@ -1,0 +1,12 @@
+# Install an appropriate PyTorch/CUDA build separately; see README.md.
+# Versions from the surviving dpgbench3 environment, not an original-run lockfile.
+accelerate==1.14.0
+diffusers==0.40.0
+transformers==5.2.0
+numpy==2.4.6
+scipy==1.17.1
+pillow==12.3.0
+tqdm==4.70.0
+sentencepiece==0.2.2
+protobuf==7.36.1
+safetensors==0.8.0

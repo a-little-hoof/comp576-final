@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/openai/guided-diffusion",
+  "commit": "22e0df8183507e13a7813f8d38d51b072ca1e67c",
+  "path": "evaluations/evaluator.py",
+  "git_blob_sha": "9590855d564dc94b9b779027a7eae3e3659dd215",
+  "scope": "Unmodified official ADM evaluator; separate from historical JiT/LTH metrics."
+}

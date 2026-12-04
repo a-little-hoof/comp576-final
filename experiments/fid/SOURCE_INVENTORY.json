@@ -1,0 +1,94 @@
+{
+  "recovered_on": "2026-12-04",
+  "historical_experiment_drivers_recovered": false,
+  "historical_results_reproduced": false,
+  "sources": [
+    {
+      "path": "adm/evaluator.py",
+      "source": "/scratch/cw220/RAE_REG_Final/guided-diffusion/evaluations/evaluator.py",
+      "kind": "unchanged recovered source",
+      "sha256": "c8f10ab1406c45d105d7f5b347e5be06c118bd2ddef1c54789c263ebae7f1ca7"
+    },
+    {
+      "path": "adm/LICENSE",
+      "source": "/scratch/cw220/RAE_REG_Final/guided-diffusion/LICENSE",
+      "kind": "unchanged recovered source",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "adm/requirements.upstream.txt",
+      "source": "/scratch/cw220/RAE_REG_Final/guided-diffusion/evaluations/requirements.txt",
+      "kind": "unchanged recovered source",
+      "sha256": "0e8dd51f87ca02adc1277a41dc6f132a8cc896bf70c1418d74c9152e361aeb83"
+    },
+    {
+      "path": "adm/SOURCE.json",
+      "source": "/scratch/cw220/guidance_search_e120/repo/third_party/adm_evaluation/SOURCE.json",
+      "kind": "unchanged recovered source",
+      "sha256": "a22e73aeb9219acbeada2bb9bbba8ec9a837385bd1196564dffcf3dc89818346"
+    },
+    {
+      "path": "adm/fid_statistics.py",
+      "source": "/scratch/cw220/RAE_REG_Final/guided-diffusion/evaluations/evaluator.py",
+      "kind": "verbatim FIDStatistics class with reduced imports",
+      "verification": "class AST equality tested against adm/evaluator.py",
+      "sha256": "c7e3668d91b04db30803845ec917d492b7475c6e4375de72dfcb32f555573a9f"
+    }
+  ],
+  "added_during_packaging": [
+    "common.py",
+    "extract_features.py",
+    "reference_statistics.py",
+    "evaluate_references.py",
+    "resample_real.py",
+    "tests/test_fid.py",
+    "requirements.txt",
+    "requirements-extraction.txt",
+    "adm/__init__.py"
+  ],
+  "search_summary": {
+    "scratch_roots": [
+      "/scratch/yw251/diffusion-pass-k",
+      "/scratch/yw251/RAE_REG_Final",
+      "/scratch/yw251/RAE-visualize",
+      "/scratch/yw251/JiTManifoldLoss",
+      "/scratch/yw251/guided-diffusion-main",
+      "/scratch/yw251/analysis"
+    ],
+    "allocation_roots": [
+      "/rhf/allocations/cw220/yw251/diffusion-pass-k-results",
+      "/rhf/allocations/cw220/yw251/RAE-new",
+      "/rhf/allocations/cw220/yw251/RAE-REG_xw105",
+      "/rhf/allocations/cw220/yw251/JiT-new",
+      "/rhf/allocations/cw220/yw251/JiT-uncond",
+      "/rhf/allocations/cw220/yw251/SiT-main"
+    ],
+    "additional_explicit_source_pointers": [
+      "/scratch/cw220/RAE_REG_Final",
+      "/scratch/yw251/guidance_search_e120/lanes/runner/fid_dual_reference.py",
+      "/scratch/cw220/guidance_search_e120/repo/third_party/adm_evaluation"
+    ],
+    "scope": "Bounded source/config searches, surviving RAE source snapshots, and origin/main code pointers. No dataset/checkpoint transfer or full-cluster scan.",
+    "findings": [
+      "The named scratch RAE/JiT/guided-diffusion directories retained no Python/shell/notebook source.",
+      "RHF RAE training snapshots retained generic evaluation modules and unrelated latent-normalization statistics code.",
+      "RAE src/eval/fid.py had a broken reference-statistics path and is not packaged.",
+      "evaluator_iteratively.py evaluates training epochs, not repeated random real-data subsets.",
+      "The independent guidance-search vendored ADM evaluator has the same SHA256 as the recovered RAE evaluator."
+    ]
+  },
+  "missing_for_exact_reproduction": [
+    "Original three-model and repeated-real-data sweep scripts",
+    "Fixed RAE/PAE/VA-VAE sample files and their model/sampler configuration",
+    "Exact reference NPZ files and their image preprocessing provenance",
+    "Original ImageNet training feature row order, selected subsets, seed schedule, and repeated-trial outputs"
+  ],
+  "validation": {
+    "command": "python -m unittest discover -s experiments/fid/tests -v",
+    "passed": 6,
+    "numpy": "1.26.0",
+    "scipy": "1.15.3",
+    "tensorflow_image_extraction_run": false,
+    "historical_imagenet_experiments_run": false
+  }
+}
