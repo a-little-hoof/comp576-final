@@ -1,0 +1,77 @@
+[
+  {
+    "model_a": "turbo_steps4",
+    "model_b": "large_cfg1",
+    "metric": "GM",
+    "max_common_k": 64,
+    "sign_change_k": [
+      9
+    ],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  },
+  {
+    "model_a": "turbo_steps4",
+    "model_b": "large_cfg1",
+    "metric": "AM",
+    "max_common_k": 64,
+    "sign_change_k": [],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  },
+  {
+    "model_a": "large_cfg1",
+    "model_b": "large_cfg7",
+    "metric": "GM",
+    "max_common_k": 256,
+    "sign_change_k": [
+      176
+    ],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  },
+  {
+    "model_a": "large_cfg1",
+    "model_b": "large_cfg7",
+    "metric": "AM",
+    "max_common_k": 256,
+    "sign_change_k": [],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  },
+  {
+    "model_a": "large_cfg3.5",
+    "model_b": "large_cfg7",
+    "metric": "GM",
+    "max_common_k": 256,
+    "sign_change_k": [
+      4
+    ],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  },
+  {
+    "model_a": "large_cfg3.5",
+    "model_b": "large_cfg7",
+    "metric": "AM",
+    "max_common_k": 256,
+    "sign_change_k": [
+      10
+    ],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  },
+  {
+    "model_a": "turbo_steps3",
+    "model_b": "turbo_steps4",
+    "metric": "GM",
+    "max_common_k": 64,
+    "sign_change_k": [
+      3,
+      53
+    ],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  },
+  {
+    "model_a": "turbo_steps3",
+    "model_b": "turbo_steps4",
+    "metric": "AM",
+    "max_common_k": 64,
+    "sign_change_k": [],
+    "interpretation": "Descriptive crossings, not significance thresholds."
+  }
+]

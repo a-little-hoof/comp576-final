@@ -1,0 +1,19 @@
+.venv*/
+__pycache__/
+*.pyc
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+figures/*.png
+runs/
+outputs/
+
+# Paper source is maintained in Overleaf.
+/main.tex
+/references.bib
+/IEEEtran.cls
+/IEEEtran.bst
+/references_audit.json

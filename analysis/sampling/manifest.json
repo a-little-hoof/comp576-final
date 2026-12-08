@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "archive_root": ".",
+  "estimator": "exact uniform-without-replacement subset mean of maximum",
+  "formula": "sum_{j=k}^n C(j-1,k-1)/C(n,k) * s_(j), then mean over prompts",
+  "score_scale": "unit scale; CSV also includes percentage scale",
+  "bootstrap": {
+    "method": "paired prompt bootstrap, percentile 95% pointwise interval",
+    "replicates": 5000,
+    "seed": 20261201,
+    "limitations": "Conditions on recovered sample pools; no sample-level, scorer, or training-seed uncertainty; not simultaneous intervals."
+  },
+  "models": {
+    "large_cfg1": {
+      "folder": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024",
+      "prompts": 800,
+      "samples_per_prompt": 256,
+      "scored_images": 204800,
+      "gm_reconstruction_max_abs_error": 0.0,
+      "gm_range": [
+        4.4915278821792836e-10,
+        1.0000000574179972
+      ],
+      "am_range": [
+        1.312648896262695e-07,
+        1.0000000574179975
+      ]
+    },
+    "large_cfg3.5": {
+      "folder": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024",
+      "prompts": 800,
+      "samples_per_prompt": 256,
+      "scored_images": 204800,
+      "gm_reconstruction_max_abs_error": 0.0,
+      "gm_range": [
+        7.047567313450068e-09,
+        1.000000060710585
+      ],
+      "am_range": [
+        0.0005450376011233295,
+        1.0000000607105868
+      ]
+    },
+    "large_cfg7": {
+      "folder": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024",
+      "prompts": 800,
+      "samples_per_prompt": 256,
+      "scored_images": 204800,
+      "gm_reconstruction_max_abs_error": 0.0,
+      "gm_range": [
+        4.774192860347986e-09,
+        1.0000000562235976
+      ],
+      "am_range": [
+        0.000656678622353943,
+        1.0000000562235976
+      ]
+    },
+    "turbo_steps1": {
+      "folder": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024",
+      "prompts": 800,
+      "samples_per_prompt": 64,
+      "scored_images": 51200,
+      "gm_reconstruction_max_abs_error": 0.0,
+      "gm_range": [
+        2.5459251870054592e-08,
+        1.0000000300474488
+      ],
+      "am_range": [
+        1.7169380131477644e-06,
+        1.0000000300474492
+      ]
+    },
+    "turbo_steps2": {
+      "folder": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024",
+      "prompts": 800,
+      "samples_per_prompt": 64,
+      "scored_images": 51200,
+      "gm_reconstruction_max_abs_error": 0.0,
+      "gm_range": [
+        1.9540006330565073e-08,
+        1.0000000255140282
+      ],
+      "am_range": [
+        3.6403362456725037e-06,
+        1.0000000255140291
+      ]
+    },
+    "turbo_steps3": {
+      "folder": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024",
+      "prompts": 800,
+      "samples_per_prompt": 64,
+      "scored_images": 51200,
+      "gm_reconstruction_max_abs_error": 0.0,
+      "gm_range": [
+        4.7527061537624155e-09,
+        1.0000000587874212
+      ],
+      "am_range": [
+        0.01545522668572729,
+        1.0000000587874212
+      ]
+    },
+    "turbo_steps4": {
+      "folder": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024",
+      "prompts": 800,
+      "samples_per_prompt": 64,
+      "scored_images": 51200,
+      "gm_reconstruction_max_abs_error": 0.0,
+      "gm_range": [
+        5.419478326576498e-09,
+        1.0000000494333687
+      ],
+      "am_range": [
+        0.009943596370897614,
+        1.0000000494333692
+      ]
+    }
+  },
+  "sources": [
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/scores_shard0of4.json",
+      "bytes": 1108350,
+      "sha256": "ee29fb6951f19851c1fc4b47dec1d398be82a9f772f64cd7615d8ba3ce9a7742",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/scores_shard1of4.json",
+      "bytes": 1108032,
+      "sha256": "5aa0f47928dd2099616399d9530942f970997cf3fdba9938a0cd5a477a933df9",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/scores_shard2of4.json",
+      "bytes": 1111481,
+      "sha256": "dae76404b9292a463bf0feeb7756f927b9aaaaab874c46147d6d776b3ab4b128",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/scores_shard3of4.json",
+      "bytes": 1107714,
+      "sha256": "8d268ef3abf205a5abe2970b675ee822f03d8507d058fbb60f2aea65dd1f5e9c",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/atoms_shard0of4.json",
+      "bytes": 8239579,
+      "sha256": "6ff0dce2e0627c1d39ed077f8cc7b48e2d1bf3cba2b679790a91ac5b5a15a14a",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/atoms_shard1of4.json",
+      "bytes": 8372898,
+      "sha256": "4b7a0ff11fd4d247d71f67f207dcde782ade27340f64ba47e421481184bfe211",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/atoms_shard2of4.json",
+      "bytes": 8025347,
+      "sha256": "ae56a9788f1bb136533f322da47a85eb956903da3a8df5ac6b9c0e60a28875e1",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg1.0_n256_r1024/atoms_shard3of4.json",
+      "bytes": 8224434,
+      "sha256": "1ce1cc88294cc942c3f8d0c209d423f6f429dc08316efe65b242515eda95dd6f",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/scores_shard0of4.json",
+      "bytes": 1098654,
+      "sha256": "bc61572a95b3243f83a20974a799e5e1cd16bb13e26f4cf554cae9e8879cdbfb",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/scores_shard1of4.json",
+      "bytes": 1095021,
+      "sha256": "abaa2cf0d59dc2a0f0414af0cab0b9ea80e6d2706ed75ab646a71aad920c0114",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/scores_shard2of4.json",
+      "bytes": 1104283,
+      "sha256": "3da0883014aff8c9707b3cce8309d56e92f2ef2043fc5025cea523e3e6b2a9b9",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/scores_shard3of4.json",
+      "bytes": 1097707,
+      "sha256": "ab3ea3ea7b522fa765257e392c4264ad0acfe9d68721086cbc4c0730684b8494",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/atoms_shard0of4.json",
+      "bytes": 8140053,
+      "sha256": "9b511668a0f47d6ba92c84d5e3056eb37cb8d695e6221c83a5e1e1ed1dcef1b3",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/atoms_shard1of4.json",
+      "bytes": 8253817,
+      "sha256": "587578e637da5e584d29ab1ed41002451a4992410fd4cef00b1104d8b913a2de",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/atoms_shard2of4.json",
+      "bytes": 7933027,
+      "sha256": "367bb2c6bb8b4ae737b2d9a743c014b819af03ce3216fb551f16a0df6bf5fa29",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg3.5_n256_r1024/atoms_shard3of4.json",
+      "bytes": 8123625,
+      "sha256": "30cafecba261031d199c982b9a41bfa5329036ad850dbbbf863a03dc68d678d3",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/scores_shard0of4.json",
+      "bytes": 1098001,
+      "sha256": "c19647ce5209fbb274667d4e0c5da93403b8e0a00ba70e168d2759dffc12e708",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/scores_shard1of4.json",
+      "bytes": 1094257,
+      "sha256": "561d29f9022bb33e9326c84376e7d41c1a358e75753c40a132498bfba5d8243f",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/scores_shard2of4.json",
+      "bytes": 1104768,
+      "sha256": "02bdbecc167495a6f47f86e397def722e4ba039d2226818bf9584e12e149551d",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/scores_shard3of4.json",
+      "bytes": 1096892,
+      "sha256": "b7cd3d033c2647a71b710ce4796b7408bd6b13b3da492aff76997cc8a184c026",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/atoms_shard0of4.json",
+      "bytes": 8133855,
+      "sha256": "88331b199c84679846c615a1de84ede3935d482062de845c553c7cbeabbe9258",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/atoms_shard1of4.json",
+      "bytes": 8246228,
+      "sha256": "c375225817bc0b5d229a89a1d12a1c9fd0a0a4567ba4e318b42f9268f90e0656",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/atoms_shard2of4.json",
+      "bytes": 7929712,
+      "sha256": "28afd415d83dfed3e9ec3e15c3acc60202f134d1bb367c9053fd036a07dc04b3",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35l_geneval2_bestofn/sd35l_cfg7.0_n256_r1024/atoms_shard3of4.json",
+      "bytes": 8117277,
+      "sha256": "6c0a20393be59896cc215d24b8053650c7129447013fd533dcdf2f1d18f1a038",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/scores_shard0of4.json",
+      "bytes": 276568,
+      "sha256": "021d68088ce06e22092fa3e1984b50b06e93eba9138012b382e877a15ade88f6",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/scores_shard1of4.json",
+      "bytes": 276495,
+      "sha256": "18f31c721de3fb5a5a50db94b5b2bbfeb5cbc06be5e34b2f3a1199dd06918681",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/scores_shard2of4.json",
+      "bytes": 277306,
+      "sha256": "b20280070c1af487af3e126fe09154d36964ba4f98ae5fa8615e296cfe722e93",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/scores_shard3of4.json",
+      "bytes": 277116,
+      "sha256": "348915cc0ed2a69a712e5fac620f8cb236fd2a56b2e552afb7aa201dec5b48e4",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/atoms_shard0of4.json",
+      "bytes": 2058537,
+      "sha256": "0081b41ab520e6167ff0a4834bd49fb25b23fcc5aa2f7f0172ec55123add11ed",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/atoms_shard1of4.json",
+      "bytes": 2093086,
+      "sha256": "8bbc39c0de8d3afca1c80e92f80c3b7403aa1b9727d02ab51e87053b912f5416",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/atoms_shard2of4.json",
+      "bytes": 2004616,
+      "sha256": "21af66e740c692a98f1d02412c329077787c6b0e9126b7c82bf153472d7d4df5",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps1_cfg0.0_n64_r1024/atoms_shard3of4.json",
+      "bytes": 2057115,
+      "sha256": "04ef06b748467817f54852724b4f9839cb258303ee4be5737e6b1549e523f7b1",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/scores_shard0of4.json",
+      "bytes": 276736,
+      "sha256": "59246a340f9549838b0037d46edac37f1c1c51d00ae384a506794487fc39f06d",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/scores_shard1of4.json",
+      "bytes": 276542,
+      "sha256": "1a9cd6c4954d1cbd0899e3e9b24f692229f808560a463ce48ad3bc6b3285b60f",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/scores_shard2of4.json",
+      "bytes": 277215,
+      "sha256": "ddead19270951c6896c73e693690d82302ea5dfbdd554ebd5a9af995218ce06f",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/scores_shard3of4.json",
+      "bytes": 277139,
+      "sha256": "03c87019e3bdff955948fad4ba8cd6c0c9a7c9ebf17c414d29949bedfd70b564",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/atoms_shard0of4.json",
+      "bytes": 2058440,
+      "sha256": "eb3bda55562db04609581cd087328ca042bff577e15347cb5dd07e4c95b90213",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/atoms_shard1of4.json",
+      "bytes": 2093086,
+      "sha256": "8f6ae0110c06761949119946c67fe93826559e7c3d1ae994aa6d55a432e82500",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/atoms_shard2of4.json",
+      "bytes": 2004074,
+      "sha256": "85ad38cb2b399f33be40105facf5f2042fcfec65cbfa7f2d7f8ef61e2a116a8d",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps2_cfg0.0_n64_r1024/atoms_shard3of4.json",
+      "bytes": 2057091,
+      "sha256": "c287285b8dfde12c990562c5868436fa34cf3dfe8540f09842a9d6f486c14708",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/scores_shard0of4.json",
+      "bytes": 276812,
+      "sha256": "d5ed70f5192d14269a8e6f24f9f8e95ddbc7a08b3efcb6d96ae338f2d36180bf",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/scores_shard1of4.json",
+      "bytes": 276518,
+      "sha256": "d23e5261554fa080f9260d50ab0e3701ae88489bb938c917b4b83b277750dffc",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/scores_shard2of4.json",
+      "bytes": 278334,
+      "sha256": "4123ba6706fa83354a7e8e9f6a8a177ff1c281bc58b1f38ea52f19a7f55d8408",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/scores_shard3of4.json",
+      "bytes": 277602,
+      "sha256": "31a8128d8300ba699123d8c034d2e7158fb5925050a6d85bdfb53259baa719d6",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/atoms_shard0of4.json",
+      "bytes": 2043892,
+      "sha256": "3d95044b98f20a6f1ba24ea20fe59e0497237bb65ee6839970dcb088df6d1c3f",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/atoms_shard1of4.json",
+      "bytes": 2074528,
+      "sha256": "122c49c977edf7d4066a5fd92d7a38d2f90a24fd5cc76554db639d68ee4e47ea",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/atoms_shard2of4.json",
+      "bytes": 1992469,
+      "sha256": "11ffc6ccaa9120c517050c948803bb69084941644022c1547c339a563e6c6b21",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps3_cfg0.0_n64_r1024/atoms_shard3of4.json",
+      "bytes": 2041333,
+      "sha256": "16554260557b743cf7edd8cfcdb029469955279b888dcf2fc2dc36bcfefae533",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/scores_shard0of4.json",
+      "bytes": 277356,
+      "sha256": "1e333089b9fbac831b3f176b691e6489ee647a227c6d44c34e1db89774e3b0ad",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/scores_shard1of4.json",
+      "bytes": 276905,
+      "sha256": "c842fbf2e742e89a1ea196e595d6ce29410fcb429d4dc3eca8a6ed19756bccb3",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/scores_shard2of4.json",
+      "bytes": 278730,
+      "sha256": "370b32e1549adf28312a7d59da58df06472ed0bfa09b51e6de09115fac97886b",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/scores_shard3of4.json",
+      "bytes": 278034,
+      "sha256": "42b03315933dd9a62c2a1b7efe2c078a78f0a195ab42044709565725049a0714",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/atoms_shard0of4.json",
+      "bytes": 2043717,
+      "sha256": "158ca171def1a16f7c76a656db906c6cffe40b574dd2df9f5777adb5b589a519",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/atoms_shard1of4.json",
+      "bytes": 2072579,
+      "sha256": "f80182c89a37c2a33118d65333587c2671e34fef7f7ef3af7b290338187c2b8c",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/atoms_shard2of4.json",
+      "bytes": 1991836,
+      "sha256": "3bcfcb11e8483cbad76af031537914203c3f32d6262083926ef8b771f409db3a",
+      "prompt_count": 200
+    },
+    {
+      "path": "outputs/sd35lt_geneval2_bestofn/sd35lt_steps4_cfg0.0_n64_r1024/atoms_shard3of4.json",
+      "bytes": 2041331,
+      "sha256": "945eed6a8b3df20806a67eeaf988c82967f9ccf1f5b4b7b87a414422c758a0e2",
+      "prompt_count": 200
+    }
+  ],
+  "protocol_sources": [
+    {
+      "path": "README.md",
+      "sha256": "36f5b355883744d1bab87d4b181892bb61a9a60b2f88e24996ac87d0f487102d",
+      "bytes": 90160
+    },
+    {
+      "path": "scripts/sd35m_geneval2_bestofn_eval.py",
+      "sha256": "608574ceb07eddbd0a6c4c08f827d9214072467982f8d0daea56dbc935498569",
+      "bytes": 11145
+    }
+  ],
+  "turbo_n256_duplicate_audit": [
+    {
+      "file": "atoms_shard0of4.json",
+      "sha256_n64": "158ca171def1a16f7c76a656db906c6cffe40b574dd2df9f5777adb5b589a519",
+      "sha256_n256": "158ca171def1a16f7c76a656db906c6cffe40b574dd2df9f5777adb5b589a519",
+      "identical": true
+    },
+    {
+      "file": "atoms_shard1of4.json",
+      "sha256_n64": "f80182c89a37c2a33118d65333587c2671e34fef7f7ef3af7b290338187c2b8c",
+      "sha256_n256": "f80182c89a37c2a33118d65333587c2671e34fef7f7ef3af7b290338187c2b8c",
+      "identical": true
+    },
+    {
+      "file": "atoms_shard2of4.json",
+      "sha256_n64": "3bcfcb11e8483cbad76af031537914203c3f32d6262083926ef8b771f409db3a",
+      "sha256_n256": "3bcfcb11e8483cbad76af031537914203c3f32d6262083926ef8b771f409db3a",
+      "identical": true
+    },
+    {
+      "file": "atoms_shard3of4.json",
+      "sha256_n64": "945eed6a8b3df20806a67eeaf988c82967f9ccf1f5b4b7b87a414422c758a0e2",
+      "sha256_n256": "945eed6a8b3df20806a67eeaf988c82967f9ccf1f5b4b7b87a414422c758a0e2",
+      "identical": true
+    },
+    {
+      "file": "scores_shard0of4.json",
+      "sha256_n64": "1e333089b9fbac831b3f176b691e6489ee647a227c6d44c34e1db89774e3b0ad",
+      "sha256_n256": "1e333089b9fbac831b3f176b691e6489ee647a227c6d44c34e1db89774e3b0ad",
+      "identical": true
+    },
+    {
+      "file": "scores_shard1of4.json",
+      "sha256_n64": "c842fbf2e742e89a1ea196e595d6ce29410fcb429d4dc3eca8a6ed19756bccb3",
+      "sha256_n256": "c842fbf2e742e89a1ea196e595d6ce29410fcb429d4dc3eca8a6ed19756bccb3",
+      "identical": true
+    },
+    {
+      "file": "scores_shard2of4.json",
+      "sha256_n64": "370b32e1549adf28312a7d59da58df06472ed0bfa09b51e6de09115fac97886b",
+      "sha256_n256": "370b32e1549adf28312a7d59da58df06472ed0bfa09b51e6de09115fac97886b",
+      "identical": true
+    },
+    {
+      "file": "scores_shard3of4.json",
+      "sha256_n64": "42b03315933dd9a62c2a1b7efe2c078a78f0a195ab42044709565725049a0714",
+      "sha256_n256": "42b03315933dd9a62c2a1b7efe2c078a78f0a195ab42044709565725049a0714",
+      "identical": true
+    }
+  ],
+  "notes": [
+    "GM is geometric mean of saved atomic VQA answer-probability scores; AM is their arithmetic mean.",
+    "The original scorer sums probabilities of listed accepted answer-token variants. No new scoring is performed.",
+    "Tiny score overshoots above one (<1e-6) are retained to preserve original scores.",
+    "Historical result text files use maximum over first k samples. They are not the estimator reported here.",
+    "Turbo has only 64 samples per prompt, including the folder named n256. Comparisons stop at k=64.",
+    "Equal k is a matched sample budget, not equal neural-function evaluations or wall-clock compute.",
+    "Archived images are unavailable; this reanalysis verifies score aggregation, not image-to-score correctness."
+  ]
+}
